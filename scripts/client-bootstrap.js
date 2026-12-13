@@ -1,7 +1,7 @@
 
 "use strict";
 (function(){
-	window.eaglercraftXOpts.assetsURI = ""assets/client-assets.epw"";
+	window.eaglercraftXOpts.assetsURI = "assets/client-assets.epw";
 
 	var launchInterval = -1;
 	var launchCounter = 1;

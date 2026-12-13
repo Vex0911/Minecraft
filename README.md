@@ -1,17 +1,19 @@
-# Eaglercraft 1.12.2 — extracted project
+# Eaglercraft 1.12.2 — separated page and extracted client assets
 
-This is a structural extraction of the uploaded single-file client, not a source-code decompilation.
+This repository contains the separated HTML page shell, the original EPW bundle, and the files extracted from that bundle.
 
-## Files
-- `index.html` — page shell, now loading separate JavaScript files.
-- `scripts/launch-config.js` — launch options and relay configuration.
-- `scripts/loader.js` — original loader code, kept intact.
-- `scripts/client-bootstrap.js` — bootstrap code; the embedded binary was moved to `assets/client-assets.epw`.
-- `assets/client-assets.epw` — embedded Eaglercraft EPW/WASM asset bundle (binary; not human-readable source).
-- `assets/loader-background.png` and `assets/page-icon.png` — extracted PNG images.
+## Project layout
 
-## Important
-- The original uploaded `index.html` is not modified; this is a separate extracted copy.
-- JavaScript contents are preserved rather than aggressively reformatted, to avoid changing behavior.
-- The large binary bundle is a compiled asset/container, not the original Java source.
-- Keep the folder structure when hosting. The page expects the `scripts/` and `assets/` paths relative to `index.html`.
+- `index.html` — page shell.
+- `scripts/` — separated launch configuration, loader, and client bootstrap scripts.
+- `assets/client-assets.epw` — original embedded EPW bundle, preserved unchanged.
+- `assets/assets/` — extracted resource-pack files, including Minecraft textures, sounds, models, and metadata.
+- `client/` — extracted client JavaScript, WebAssembly modules, launcher, icons, and debug data.
+- `lang/` — extracted language resources.
+- `ASSET-MANIFEST.txt` — manifest for extracted asset files.
+- `SOURCE-MANIFEST.txt` — manifest for the separated page-shell files.
+- `EXTRACTION_REPORT.json` — detailed extraction report.
+
+## Notes
+
+The extraction separates the original page scripts and unpacks the EPW container. It does not decompile WebAssembly into original Java source. The original EPW is retained so the existing loader configuration remains available. Keep the directory structure intact when hosting the project.

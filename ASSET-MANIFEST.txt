@@ -1,7 +1,7 @@
 Eaglercraft EPW extraction manifest
 Source SHA-256: 0b5190227441ffd0caabfbeab8f0ecd15dc3b4a1fe89b20f81483aa1ef64a048
 Files: 5803
-Total extracted bytes: 33003207
+Total extracted bytes: 33004057
 
          0  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  assets/assets/.mcassetsroot
       3980  ce2e84a2f39d1e05ac37b09ff2a34bb6d409d374c02160f949ea38611e4d14fc  assets/assets/eagler/audioctx_test_ogg.dat
@@ -4404,7 +4404,7 @@ Total extracted bytes: 33003207
        621  0ef52a192bae609c79f7e54b585f2ff6548529e09db3088beae8be1d798df06e  assets/assets/minecraft/textures/blocks/chorus_plant.png
        584  e09dba954fe5ae85fd223cb514ad36bf50a13f8f486b8f39eda1692068b4da19  assets/assets/minecraft/textures/blocks/clay.png
        239  6ed6a7978ee422566e6e1aa6ffc109502ecdc195e8237b077a24fb6fae23c8d1  assets/assets/minecraft/textures/blocks/coal_block.png
-       257  e99973bae2347c3f4d250319be3055ba62407e633880d64c7e071e4b67d3bd2d  assets/assets/minecraft/textures/blocks/coal_ore.png
+       415  2f5afd83eb73f308366ba234919a998c868eb2d626b515fd58848365217a2955  assets/assets/minecraft/textures/blocks/coal_ore.png
        596  62c9081c0fd20dc1dad89a3552a3d8ec21cd375ef641b6a7df77686e3b404e7a  assets/assets/minecraft/textures/blocks/coarse_dirt.png
        568  58e7a8d0e8a81f7e4aaa73f453ec960e40004c692d48dab89df7ef53b26c4b4a  assets/assets/minecraft/textures/blocks/cobblestone.png
        630  96439c093b80a4ead2b786e85a29df36c192649af983b5d2ca48c4fb96f72c56  assets/assets/minecraft/textures/blocks/cobblestone_mossy.png
@@ -4473,7 +4473,7 @@ Total extracted bytes: 33003207
        211  0812dac1274ce5ea7eb354eb4496ad9a8cf5ca1f2c5a567229dded4e20102ef3  assets/assets/minecraft/textures/blocks/destroy_stage_8.png
        218  1a04b1086d8f2dbad274ee92d3e5368e10b523fdfb4b046347b63dade0d84414  assets/assets/minecraft/textures/blocks/destroy_stage_9.png
        468  3eb72c7e09a382394f0f6a3dc4c98d111a864b0ae0262bad8c4981d76ac86c87  assets/assets/minecraft/textures/blocks/diamond_block.png
-       262  78faaf2c633232a576dfb34d7af101ccd0466c23bc94e37ad69d00a7c56f0178  assets/assets/minecraft/textures/blocks/diamond_ore.png
+       451  950a71f865d56a9e5726cbedde04d2cf153201a637c13fbfd3298db64c898144  assets/assets/minecraft/textures/blocks/diamond_ore.png
        266  fb0450253248276e0b8d653d5a4d21c59763cbf775c0e048469ff500afaaef68  assets/assets/minecraft/textures/blocks/dirt.png
        429  5af4d02181ca42d6c2efc66369339e1148a3b028deb288668594cbd6a1825499  assets/assets/minecraft/textures/blocks/dirt_podzol_side.png
        634  67247159a26627cd2bb4ffde2e4fd71bde8eb66d91a94667fd3acc35eafec756  assets/assets/minecraft/textures/blocks/dirt_podzol_top.png
@@ -4511,7 +4511,7 @@ Total extracted bytes: 33003207
        492  f3d2d27f1e78e0deb2158f235208e7782345e496e8580a8c8785deedcf926f05  assets/assets/minecraft/textures/blocks/dropper_front_horizontal.png
        501  c61f4c659c7d1f8c74223e4f4abe5c0eda8d32287d6448b9eae97c2889885324  assets/assets/minecraft/textures/blocks/dropper_front_vertical.png
        658  3af75337269ffea8f9b9dceae2b999776555577a214163315031cee0ef0b7ae3  assets/assets/minecraft/textures/blocks/emerald_block.png
-       363  99e9c87c922c58a98ee35d6afd96d7ca6da504c8e540addaf634f3b5fe6e1759  assets/assets/minecraft/textures/blocks/emerald_ore.png
+       455  9d70c197b44f91e8ff9507cf48e7ceb871a2014598f19e48edf0592fd7d95baf  assets/assets/minecraft/textures/blocks/emerald_ore.png
        437  902d72bf9bd2477d8d23e13038292dd7a94270e7451437233732072443f1354f  assets/assets/minecraft/textures/blocks/enchanting_table_bottom.png
        359  efd38bdb1b93514396e8a7b01b8b8c0a6ed57e279f9cd31176d941149341120e  assets/assets/minecraft/textures/blocks/enchanting_table_side.png
        221  3b64a27f39cd133164328e5bebd258f33a1f48da9e29870688e3b71abc792f5a  assets/assets/minecraft/textures/blocks/enchanting_table_top.png
@@ -4600,7 +4600,7 @@ Total extracted bytes: 33003207
        343  11da12c90bd05f5b104f2372dfd2e124505b83cd61118b96705aff5b7c61aa35  assets/assets/minecraft/textures/blocks/glazed_terracotta_yellow.png
        283  d6b0cb68ba48957b0d2172cd8f242a9df1d8627c3aea0c8d23b8f0edde4d17e2  assets/assets/minecraft/textures/blocks/glowstone.png
        528  35e960cde5f17f5bab6343065ac3439b8782a0bec8156365ccad808f21e34749  assets/assets/minecraft/textures/blocks/gold_block.png
-       263  be0237a689e2c2a333ddc6f090a91734d417ee1dc891e9ce5d1cba49b9b99cae  assets/assets/minecraft/textures/blocks/gold_ore.png
+       414  add3b359719d43d4108f35f18251cec91e47a47fccc48ed2cd34a5fb6f9af510  assets/assets/minecraft/textures/blocks/gold_ore.png
        406  dc310f1f989a0c8e9f4263ef9f3cb517303d01a70b9f8af4e4ad053b10061c20  assets/assets/minecraft/textures/blocks/grass_path_side.png
        796  44957a1ce8c9f158b0135d0749164bbdefa32b8085be0ad426cccf0f974c1719  assets/assets/minecraft/textures/blocks/grass_path_top.png
        408  1f5d4845b34eeaf96a9fed2196cb01ba3cd4c5673873a5b721f106b0c8164ed9  assets/assets/minecraft/textures/blocks/grass_side.png
@@ -4634,14 +4634,14 @@ Total extracted bytes: 33003207
        465  7458dcabd1c03cee102e5da98bb7b7ea5c6a8b7e51b143ab044a0718c9030463  assets/assets/minecraft/textures/blocks/ice_packed.png
        490  8ea0b87c6f9993233896587af1aeb6dfffd81878872d33be780f2d3a537365e2  assets/assets/minecraft/textures/blocks/iron_bars.png
        333  11e01710dfb4bcd5084b15d36ca33a3b81cb60db453876b30d33ef8356a36121  assets/assets/minecraft/textures/blocks/iron_block.png
-       265  81c082a2a1a570f4adf7a022144842523932c367aa3fc2e661085473ad910bbf  assets/assets/minecraft/textures/blocks/iron_ore.png
+       447  3c9cb84e1e27018174a9fc92ba344c768dc2b0f05614959a51751a43fa4aea78  assets/assets/minecraft/textures/blocks/iron_ore.png
        279  2246aa9b29e49246c5bcaa16101cb0db41c95c4b356bf5774e04c24334146cfc  assets/assets/minecraft/textures/blocks/iron_trapdoor.png
        409  962e301c441ba8fcc1a00ad3e6d839cd4d9a5096c69e200b5c7598120f914ae6  assets/assets/minecraft/textures/blocks/itemframe_background.png
        395  e074c49e1ef5bc2625eba30829e9080209f21334e216af4203c5363acf0f31b5  assets/assets/minecraft/textures/blocks/jukebox_side.png
        356  06e295c1bea2162bab67096fea3df28664c62d2816d94914dbed7abc957b9ff9  assets/assets/minecraft/textures/blocks/jukebox_top.png
        280  a62f4a7097f47b73ae38afb9105f0ecde0f899b70c7f4edb597826de58a609c7  assets/assets/minecraft/textures/blocks/ladder.png
        668  734fe879dd55d2245d0a6f15a1b9f5de2f46f2dacaa72206546e86129eea8e46  assets/assets/minecraft/textures/blocks/lapis_block.png
-       446  f05c45053caadcb9a61490cae50bc31e2dee91426900effc4cfd2a9b74fc2d32  assets/assets/minecraft/textures/blocks/lapis_ore.png
+       607  4c4bafb3332f481b268fb172b77acd123f8c5db5e8ec0aef6e8f35a1da27a93f  assets/assets/minecraft/textures/blocks/lapis_ore.png
       5603  b0c7fe1a91d2425747bea5b12731f6416af82780fadd66c5781835b7f2ef5865  assets/assets/minecraft/textures/blocks/lava_flow.png
         49  77259cdf09fe827c6d23896cd8b2d6cdf5da1d2ab8d3efcdccd7641cca9a4898  assets/assets/minecraft/textures/blocks/lava_flow.png.mcmeta
       6540  6940e937d0c1bd64e87baf5e166ca37134e44ba929bc1cd46ca18775bbec23a3  assets/assets/minecraft/textures/blocks/lava_still.png
@@ -4730,7 +4730,7 @@ Total extracted bytes: 33003207
        358  1cd580a7bed6de65762e286524e5a7105cdcb3d5989ac67b7ee81cc2f0c775cf  assets/assets/minecraft/textures/blocks/quartz_block_lines_top.png
        364  25ff07e1b7b4cb714f8951791be3d76f310ffacf697ee17597cb0835d6163c60  assets/assets/minecraft/textures/blocks/quartz_block_side.png
        364  25ff07e1b7b4cb714f8951791be3d76f310ffacf697ee17597cb0835d6163c60  assets/assets/minecraft/textures/blocks/quartz_block_top.png
-       897  fc7e9e5844e1e83691eedfd46b77da09b3b3d581329ab3f32fd302c480876aed  assets/assets/minecraft/textures/blocks/quartz_ore.png
+       640  2227fa216163eadbefe5f792a588b5ad7adc388334db4ec1d5f047abc74bac45  assets/assets/minecraft/textures/blocks/quartz_ore.png
        268  7f9002bf24bed40535027c054d934cd7331159e8e276a8fe69902af0bef6728c  assets/assets/minecraft/textures/blocks/rail_activator.png
        318  cc361d99d27055e58bc03b067fc6b8bf1b06721db3c7fe8cc00c891f66f1f172  assets/assets/minecraft/textures/blocks/rail_activator_powered.png
        309  6d10fe4bac16bdcc5bca1caf8803fa13c0c3ba40d7a7a67b43f5cffbf0a94f13  assets/assets/minecraft/textures/blocks/rail_detector.png
@@ -4753,7 +4753,7 @@ Total extracted bytes: 33003207
         90  8de639b48b4c9290bdda201eba48c5d00ef96a0cd558b391d0e8833da6f6be92  assets/assets/minecraft/textures/blocks/redstone_dust_overlay.png
        616  34cf23a56c22c8e5b0d3930b403d71b22ecfd33854d65191db2ad52a443f9692  assets/assets/minecraft/textures/blocks/redstone_lamp_off.png
        682  2e2faadb7cc57fed14a8d79119c7f2b54e02dea35e67c4af4c9d5e34d4717cf7  assets/assets/minecraft/textures/blocks/redstone_lamp_on.png
-       264  d5c28eb0593d27e101356ad856147a812fd1e8220275a40abc54fefcbd408947  assets/assets/minecraft/textures/blocks/redstone_ore.png
+       438  bec18e8ecab4ea6338f7590594a87c6ae246cc46642ef94ec4b7a88b04d8d8dd  assets/assets/minecraft/textures/blocks/redstone_ore.png
        155  7fddaea22c4f245859def11979a521d93cddcec5ae5360f721a165987d67965b  assets/assets/minecraft/textures/blocks/redstone_torch_off.png
        160  535ad48854df297c13c130125f4a1810c08c060562988ca6cb21e938a7752503  assets/assets/minecraft/textures/blocks/redstone_torch_on.png
        186  44200a25dde177b89bdb421f879aaeaabe16b2f823140eaf1ddf743fbee03980  assets/assets/minecraft/textures/blocks/reeds.png

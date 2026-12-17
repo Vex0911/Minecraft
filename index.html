@@ -66,5 +66,29 @@ b.src=a;document.head.appendChild(b)}}}}}else b='window.eaglercraftXOpts.contain
 <p style="margin-top:30px;"><button id="skipCountdown" autofocus>Skip Countdown</button></p></div>
 </div>
 </div>
+
+<style>
+#download-epw-button {
+  position: fixed;
+  top: max(12px, env(safe-area-inset-top));
+  right: max(12px, env(safe-area-inset-right));
+  z-index: 2147483647;
+  display: inline-block;
+  padding: 10px 14px;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 8px;
+  background: rgba(25,25,25,.92);
+  color: #fff;
+  font: 600 13px/1.2 sans-serif;
+  text-decoration: none;
+  box-shadow: 0 2px 10px rgba(0,0,0,.35);
+}
+#download-epw-button:focus-visible {
+  outline: 3px solid #7db7ff;
+  outline-offset: 3px;
+}
+</style>
+<a id="download-epw-button" href="assets/client-assets.epw" download="client-assets.epw" title="Download the original Eaglercraft asset bundle">Download EPW</a>
+
 </body>
 </html>

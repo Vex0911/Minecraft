@@ -19,4 +19,6 @@ This repository contains the separated HTML page shell, the original EPW bundle,
 
 The extraction separates the original page scripts and unpacks the EPW container. It does not decompile WebAssembly into original Java source. The original EPW bundle is kept unchanged so its integrity checks continue to pass. The outlined ore textures are provided as a separate optional resource pack.
 
+If the launcher reports an invalid EPW checksum, reload the page to fetch a current copy. To verify a downloaded bundle, its expected SHA-256 is `0b5190227441ffd0caabfbeab8f0ecd15dc3b4a1fe89b20f81483aa1ef64a048` (16,770,268 bytes).
+
 To use the optional Fullbright pack, download `resourcepacks/fullbright.zip` and enable it from the in-game **Options → Resource Packs** screen. See `resourcepacks/README.md` for details. The outlined ore pack is `resourcepacks/outlined-ores.zip`.
